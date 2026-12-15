@@ -46,7 +46,7 @@ The page then appears automatically in the sidebar, under its group, and as a ca
 
 ## My Projects page
 
-Lists your public, non-fork GitHub repositories automatically each time the site rebuilds. Hide one by adding its name to `hide_projects` in `_config.yml`.
+Lists your public, non-forked GitHub repositories automatically each time the site rebuilds. Hide one by adding its name to `hide_projects` in `_config.yml`.
 
 ## Where things live
 
@@ -54,3 +54,5 @@ Lists your public, non-fork GitHub repositories automatically each time the site
 - `_layouts/default.html` shared page frame and the automatic menu
 - `assets/site.css` all styling (dark theme colours at the top)
 - `assets/site.js` mobile menu, filter box, image viewer (no internet calls)
+
+- 
