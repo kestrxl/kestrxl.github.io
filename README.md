@@ -9,7 +9,6 @@ Create a new `.html` file in the main folder. Start it with a short header, then
 ```
 ---
 title: Page Title
-group: Computers
 intro: One line about what's on this page.
 order: 14
 ---
@@ -28,9 +27,9 @@ The page then appears automatically in the sidebar, under its group, and as a ca
 | Line | What it does |
 |---|---|
 | `title:` | Page name (required). Used in the menu and browser tab. |
-| `group:` | Sidebar heading to list it under. A new group name makes a new heading. |
+| `group:` | Optional sidebar heading to list it under. Pages currently have none, so the menu is one flat list. |
 | `intro:` | Grey summary under the heading and on the home page card. |
-| `order:` | Position in the menu. Pages without it go last, A to Z. Current numbers: Computers 10s, Access & Input 20s, Learning 30s, Projects 40s. |
+| `order:` | Position in the menu. Pages without it go last, A to Z. Pages are numbered 1 to 11 in menu order; pick a number between two pages (like 4.5) to slot a new one in. |
 | `menu:` | Shorter label for the menu. `menu: false` hides the page from the menu. |
 | `heading:` | Big page heading, if it should differ from the title. |
 | `filter: false` | Hide the "Filter this page" box. |
